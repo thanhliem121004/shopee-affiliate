@@ -1,0 +1,107 @@
+╔══════════════════════════════════════════════════════════════╗
+║           DEPLOY CHECKLIST - SHOPEE AFFILIATE                ║
+║                  Minh Châu Collection                        ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 TRƯỚC KHI DEPLOY
+  ✅ Build test thành công (npm run build)
+  ✅ Firebase đã cấu hình
+  ✅ Cloudinary đã setup
+  ✅ Tất cả tính năng hoạt động
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔹 BƯỚC 1: GITHUB (3 phút)
+  ☐ Vào https://github.com/new
+  ☐ Tạo repo mới (Private)
+  ☐ Copy URL repo
+  ☐ Chạy git-setup.bat
+  ☐ Thêm remote: git remote add origin URL
+  ☐ Push: git push -u origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔹 BƯỚC 2: VERCEL (5 phút)
+  ☐ Vào https://vercel.com
+  ☐ Login với GitHub
+  ☐ Add New → Project
+  ☐ Import repo
+  ☐ Kiểm tra config:
+      ☐ Framework: Vite
+      ☐ Build: npm run build
+      ☐ Output: dist
+  ☐ Thêm Environment Variables (9 biến):
+      ☐ VITE_FIREBASE_API_KEY
+      ☐ VITE_FIREBASE_AUTH_DOMAIN
+      ☐ VITE_FIREBASE_PROJECT_ID
+      ☐ VITE_FIREBASE_STORAGE_BUCKET
+      ☐ VITE_FIREBASE_MESSAGING_SENDER_ID
+      ☐ VITE_FIREBASE_APP_ID
+      ☐ VITE_FIREBASE_MEASUREMENT_ID
+      ☐ VITE_CLOUDINARY_CLOUD_NAME
+      ☐ VITE_CLOUDINARY_UPLOAD_PRESET
+  ☐ Click Deploy
+  ☐ Đợi 2-3 phút
+  ☐ Copy URL Vercel
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔹 BƯỚC 3: FIREBASE (2 phút)
+  ☐ Vào https://console.firebase.google.com
+  ☐ Chọn project: shopee-affiliate-e8c1d
+  ☐ Authentication → Settings → Authorized domains
+  ☐ Add domain Vercel (không có https://)
+  ☐ Firestore Database → Rules
+  ☐ Copy từ file firestore.rules
+  ☐ Click Publish
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔹 BƯỚC 4: TEST (5 phút)
+  ☐ Mở URL Vercel
+  ☐ Test trang chủ
+  ☐ Test Products
+  ☐ Test Blog
+  ☐ Test TikTok
+  ☐ Test About
+  ☐ Vào /admin
+  ☐ Login
+  ☐ Test Dashboard
+  ☐ Test upload ảnh
+  ☐ Test tạo product
+  ☐ Test tạo blog
+  ☐ Test tạo tiktok
+  ☐ Test trên mobile
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ HOÀN THÀNH!
+
+Website URL: _________________________________
+
+Admin URL: ___________________________________/admin
+
+Ngày deploy: _________________________________
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 GHI CHÚ:
+- Mỗi lần update code: git add . → git commit -m "..." → git push
+- Vercel tự động deploy trong 2 phút
+- Check logs tại: https://vercel.com/dashboard
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐛 TROUBLESHOOTING:
+- Build failed → npm run build → fix lỗi
+- Login không hoạt động → Check Firebase Authorized domains
+- Ảnh không upload → Check Environment Variables
+- Trang trắng → Check Console (F12)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THỜI GIAN TỔNG: 10-15 phút
+CHI PHÍ: MIỄN PHÍ 🎉
+ĐỘ KHÓ: Dễ ⭐⭐
+
+CHÚC BẠN THÀNH CÔNG! 🚀
